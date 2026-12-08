@@ -3,7 +3,7 @@
 # nova sozinho a cada build. Site 100% estatico servido por nginx (sem backend).
 services:
   ct-portas-abertas:
-    image: ghcr.io/pet-eng-comp-org/ct-portas-abertas@sha256:76f5ef18711ea6bc777d452c93f6a629a1b22cc7d8167c1e5611811f133f24bd
+    image: ghcr.io/pet-eng-comp-org/ct-portas-abertas@sha256:3e906ccd913dcf1775fdcebc1182888ef56cd12b0a6b169e0757b3aedd04887f
     logging:
       driver: json-file
       options:
